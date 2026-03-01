@@ -1,0 +1,11 @@
+const NAluno = "toninho arthur"
+const idade = "16"
+const matriculado = true;
+
+if (matriculado == true) {
+    const matricula = "SIM";
+    console.log(`O aluno ${NAluno} tem ${idade} anos. Status de matricula ${matricula}`);
+} else {
+    const matricula = "NÃO";
+    console.log(`O aluno ${NAluno} tem ${idade} anos. Status de matricula ${matricula}`);
+}
